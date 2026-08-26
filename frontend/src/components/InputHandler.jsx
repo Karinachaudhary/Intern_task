@@ -8,7 +8,7 @@ function InputHandler() {
   };
 
   return (
-<div className="mx-auto text-center p-6 border rounded-xl shadow-md bg-white w-full max-w-md space-y-4">z
+<div className="mx-auto text-center p-6 border rounded-xl shadow-md bg-white w-full max-w-md space-y-4">
       <h2 className="text-xl font-bold text-gray-800">Live Input Handler</h2>
       {/* Input */}
       <input
@@ -25,9 +25,7 @@ function InputHandler() {
         rows="4"
         className="w-full border p-2 rounded bg-gray-50 text-gray-700 resize-none"
       />
-      <p className="text-sm font-medium text-gray-600">
-        You typed: <span className="font-bold text-gray-900">{text || "..."}</span>
-      </p>
+      
     </div>
   )
 }
